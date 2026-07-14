@@ -51,7 +51,7 @@ Random Forest gives more precise, better-calibrated predictions overall, while L
 
 ## Repository Contents
 
-- `COMP90089GroupAssignment.ipynb` — Full pipeline: BigQuery data extraction, labeling, feature engineering, nested CV training, evaluation, and SHAP analysis
+- `MLH_AKI.ipynb` — Full pipeline: BigQuery data extraction, labeling, feature engineering, nested CV training, evaluation, and SHAP analysis
 - `MLH_Final_Report.pdf` — Full written report (introduction, methods, results, discussion, references)
 
 ## Requirements
@@ -84,6 +84,3 @@ Running the notebook requires:
 
 Ahmad Alzlfawi, Weiju Chien, Manav Gupta, Yujia Zhang — COMP90089, University of Melbourne
 
-## License
-
-Add a license of your choice (e.g. MIT) if you intend this repo to be reused.
